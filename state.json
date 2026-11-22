@@ -1,5 +1,5 @@
 {
-  "next_topic": 1,
+  "next_topic": 4,
   "posted": [
     {
       "date": "2026-11-09",
@@ -99,6 +99,43 @@
         "when": "2026-11-20 18:30 KST",
         "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
       }
+    },
+    {
+      "date": "2026-11-23",
+      "topic": 1,
+      "keyword": "미용문신 전문교육기관",
+      "files": [
+        "2026-11/20261123_beauty-tattoo-institute_1.jpg",
+        "2026-11/20261123_beauty-tattoo-institute_2.jpg",
+        "2026-11/20261123_beauty-tattoo-institute_3.jpg",
+        "2026-11/20261123_beauty-tattoo-institute_4.jpg"
+      ],
+      "metricool_id": 437450451
+    },
+    {
+      "date": "2026-11-25",
+      "topic": 2,
+      "keyword": "반영구 재수강",
+      "files": [
+        "2026-11/20261125_brow-retake-realistic_1.jpg",
+        "2026-11/20261125_brow-retake-realistic_2.jpg",
+        "2026-11/20261125_brow-retake-realistic_3.jpg",
+        "2026-11/20261125_brow-retake-realistic_4.jpg"
+      ],
+      "metricool_id": 437450661,
+      "note": "brand/brows 비어 있어 눈썹 사진 없이 텍스트·특허증·수업 사진으로 구성"
+    },
+    {
+      "date": "2026-11-27",
+      "topic": 3,
+      "keyword": "반영구 창업",
+      "files": [
+        "2026-11/20261127_brow-startup_1.jpg",
+        "2026-11/20261127_brow-startup_2.jpg",
+        "2026-11/20261127_brow-startup_3.jpg",
+        "2026-11/20261127_brow-startup_4.jpg"
+      ],
+      "metricool_id": 437450671
     }
   ]
 }
