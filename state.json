@@ -1,5 +1,5 @@
 {
-  "next_topic": 2,
+  "next_topic": 5,
   "posted": [
     {
       "date": "2026-11-09",
@@ -184,6 +184,54 @@
       ],
       "metricool_id": 449883133,
       "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": 2,
+      "keyword": "리커버복원술",
+      "files": [
+        "2026-12/20261207_recover-restore_1.jpg",
+        "2026-12/20261207_recover-restore_2.jpg",
+        "2026-12/20261207_recover-restore_3.jpg",
+        "2026-12/20261207_recover-restore_4.jpg",
+        "2026-12/20261207_recover-restore_5.jpg",
+        "2026-12/20261207_recover-restore_6.jpg",
+        "2026-12/20261207_recover-restore_7.jpg"
+      ],
+      "metricool_id": 456264629,
+      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": 3,
+      "keyword": "문신사 국가시험",
+      "files": [
+        "2026-12/20261209_tattoo-exam_1.jpg",
+        "2026-12/20261209_tattoo-exam_2.jpg",
+        "2026-12/20261209_tattoo-exam_3.jpg",
+        "2026-12/20261209_tattoo-exam_4.jpg",
+        "2026-12/20261209_tattoo-exam_5.jpg",
+        "2026-12/20261209_tattoo-exam_6.jpg",
+        "2026-12/20261209_tattoo-exam_7.jpg"
+      ],
+      "metricool_id": 456264637,
+      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": 4,
+      "keyword": "눈썹문신 푸른빛",
+      "files": [
+        "2026-12/20261211_brow-blue-tone_1.jpg",
+        "2026-12/20261211_brow-blue-tone_2.jpg",
+        "2026-12/20261211_brow-blue-tone_3.jpg",
+        "2026-12/20261211_brow-blue-tone_4.jpg",
+        "2026-12/20261211_brow-blue-tone_5.jpg",
+        "2026-12/20261211_brow-blue-tone_6.jpg",
+        "2026-12/20261211_brow-blue-tone_7.jpg"
+      ],
+      "metricool_id": 456264649,
+      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
     }
   ]
 }
