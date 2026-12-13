@@ -1,4 +1,4 @@
-import asyncio, json, html
+import asyncio, json, html, os
 from playwright.async_api import async_playwright
 from PIL import Image
 
@@ -70,7 +70,7 @@ def check(d, i, n):
     items=''.join(f'<div class="row" style="padding:10px 0"><div style="flex:0 0 22px;height:22px;border:2px solid #8e0c2c;border-radius:5px;color:#8e0c2c;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center">✓</div><div style="font-size:14.5px;line-height:1.5">{t}</div></div>' for t in d['items'])
     return f'''<section class="s"><div class="bar"></div><div class="lab">{d['lab']}</div><div class="h">{d['h']}</div><div class="rule" style="top:{d.get('rt',140)}px"></div>
 <div class="card" style="position:absolute;left:34px;right:34px;top:{d.get('rt',140)+18}px;padding:6px 20px">{items}</div>
-<div style="position:absolute;left:34px;right:34px;bottom:52px;text-align:center;font-size:13px;color:#8e0c2c;font-weight:700">📌 학원 상담 전에 꺼내 보도록 저장해 두세요</div>{ft(i,n)}</section>'''
+<div style="position:absolute;left:34px;right:34px;bottom:52px;text-align:center;font-size:13px;color:#8e0c2c;font-weight:700">{d.get('save','📌 학원 상담 전에 꺼내 보도록 저장해 두세요')}</div>{ft(i,n)}</section>'''
 
 def cta(d, i, n):
     return f'''<section class="s" style="background:#2b0a12">
@@ -95,7 +95,7 @@ async def render(posts):
             n = len(slides)
             body = ''.join(F[s['t']](s, k + 1, n) for k, s in enumerate(slides))
             open(f'{name}.html', 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
-            await pg.goto(f'file:///home/claude/insta_w49/{name}.html')
+            await pg.goto(f'file://{os.getcwd()}/{name}.html')
             await pg.wait_for_timeout(800)
             els = await pg.query_selector_all('section.s')
             for k, e in enumerate(els):
