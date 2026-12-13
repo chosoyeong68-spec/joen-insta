@@ -1,5 +1,5 @@
 {
-  "next_topic": 5,
+  "next_topic": 3,
   "posted": [
     {
       "date": "2026-11-09",
@@ -231,6 +231,54 @@
         "2026-12/20261211_brow-blue-tone_7.jpg"
       ],
       "metricool_id": 456264649,
+      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": 5,
+      "keyword": "반영구학원 상담",
+      "files": [
+        "2026-12/20261214_academy-consult_1.jpg",
+        "2026-12/20261214_academy-consult_2.jpg",
+        "2026-12/20261214_academy-consult_3.jpg",
+        "2026-12/20261214_academy-consult_4.jpg",
+        "2026-12/20261214_academy-consult_5.jpg",
+        "2026-12/20261214_academy-consult_6.jpg",
+        "2026-12/20261214_academy-consult_7.jpg"
+      ],
+      "metricool_id": 466100027,
+      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": 1,
+      "keyword": "눈썹문신 연습",
+      "files": [
+        "2026-12/20261216_brow-practice_1.jpg",
+        "2026-12/20261216_brow-practice_2.jpg",
+        "2026-12/20261216_brow-practice_3.jpg",
+        "2026-12/20261216_brow-practice_4.jpg",
+        "2026-12/20261216_brow-practice_5.jpg",
+        "2026-12/20261216_brow-practice_6.jpg",
+        "2026-12/20261216_brow-practice_7.jpg"
+      ],
+      "metricool_id": 466100234,
+      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": 2,
+      "keyword": "사실묘사 눈썹",
+      "files": [
+        "2026-12/20261218_realistic-brow_1.jpg",
+        "2026-12/20261218_realistic-brow_2.jpg",
+        "2026-12/20261218_realistic-brow_3.jpg",
+        "2026-12/20261218_realistic-brow_4.jpg",
+        "2026-12/20261218_realistic-brow_5.jpg",
+        "2026-12/20261218_realistic-brow_6.jpg",
+        "2026-12/20261218_realistic-brow_7.jpg"
+      ],
+      "metricool_id": 466100383,
       "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
     }
   ]
