@@ -1,445 +1,493 @@
 {
-  "next_topic": 1,
-  "posted": [
-    {
-      "date": "2026-11-09",
-      "topic": 3,
-      "file": "2026-11/20261109_last-choice.jpg",
-      "metricool_id": 417042117,
-      "keyword": "반영구학원",
-      "note": "알림 미확인으로 미발행 → 2026-11-10 20:00 자동발행으로 재예약",
-      "republish_metricool_id": 422883282,
-      "realphoto_repost": {
-        "metricool_id": 435170125,
-        "when": "2026-11-20 16:00 KST",
-        "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "topic": 1,
-      "keyword": "눈썹문신학원",
-      "files": [
-        "2026-11/20261111_eyebrow-academy-patent_1.jpg",
-        "2026-11/20261111_eyebrow-academy-patent_2.jpg",
-        "2026-11/20261111_eyebrow-academy-patent_3.jpg",
-        "2026-11/20261111_eyebrow-academy-patent_4.jpg"
-      ],
-      "metricool_id": 422883681,
-      "realphoto_repost": {
-        "metricool_id": 435170203,
-        "when": "2026-11-20 16:30 KST",
-        "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "topic": 2,
-      "keyword": "망친눈썹 복구",
-      "files": [
-        "2026-11/20261113_ruined-brow-recover_1.jpg",
-        "2026-11/20261113_ruined-brow-recover_2.jpg",
-        "2026-11/20261113_ruined-brow-recover_3.jpg",
-        "2026-11/20261113_ruined-brow-recover_4.jpg"
-      ],
-      "metricool_id": 422883697,
-      "realphoto_repost": {
-        "metricool_id": 435170283,
-        "when": "2026-11-20 17:00 KST",
-        "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "topic": 3,
-      "keyword": "문신사자격증",
-      "files": [
-        "2026-11/20261116_tattoo-license_1.jpg",
-        "2026-11/20261116_tattoo-license_2.jpg",
-        "2026-11/20261116_tattoo-license_3.jpg",
-        "2026-11/20261116_tattoo-license_4.jpg"
-      ],
-      "metricool_id": 428779021,
-      "realphoto_repost": {
-        "metricool_id": 435170339,
-        "when": "2026-11-20 17:30 KST",
-        "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "topic": 4,
-      "keyword": "눈썹 잔흔 수정",
-      "files": [
-        "2026-11/20261118_brow-residue-fix_1.jpg",
-        "2026-11/20261118_brow-residue-fix_2.jpg",
-        "2026-11/20261118_brow-residue-fix_3.jpg",
-        "2026-11/20261118_brow-residue-fix_4.jpg"
-      ],
-      "metricool_id": 428779031,
-      "realphoto_repost": {
-        "metricool_id": 435170418,
-        "when": "2026-11-20 18:00 KST",
-        "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "topic": 5,
-      "keyword": "군자역 반영구",
-      "files": [
-        "2026-11/20261120_gunja-academy_1.jpg",
-        "2026-11/20261120_gunja-academy_2.jpg",
-        "2026-11/20261120_gunja-academy_3.jpg",
-        "2026-11/20261120_gunja-academy_4.jpg"
-      ],
-      "metricool_id": 428779042,
-      "realphoto_repost": {
-        "metricool_id": 435170495,
-        "when": "2026-11-20 18:30 KST",
-        "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "topic": 1,
-      "keyword": "미용문신 전문교육기관",
-      "files": [
-        "2026-11/20261123_beauty-tattoo-institute_1.jpg",
-        "2026-11/20261123_beauty-tattoo-institute_2.jpg",
-        "2026-11/20261123_beauty-tattoo-institute_3.jpg",
-        "2026-11/20261123_beauty-tattoo-institute_4.jpg"
-      ],
-      "metricool_id": 437450451
-    },
-    {
-      "date": "2026-11-25",
-      "topic": 2,
-      "keyword": "반영구 재수강",
-      "files": [
-        "2026-11/20261125_brow-retake-realistic_1.jpg",
-        "2026-11/20261125_brow-retake-realistic_2.jpg",
-        "2026-11/20261125_brow-retake-realistic_3.jpg",
-        "2026-11/20261125_brow-retake-realistic_4.jpg"
-      ],
-      "metricool_id": 437450661,
-      "note": "brand/brows 비어 있어 눈썹 사진 없이 텍스트·특허증·수업 사진으로 구성"
-    },
-    {
-      "date": "2026-11-27",
-      "topic": 3,
-      "keyword": "반영구 창업",
-      "files": [
-        "2026-11/20261127_brow-startup_1.jpg",
-        "2026-11/20261127_brow-startup_2.jpg",
-        "2026-11/20261127_brow-startup_3.jpg",
-        "2026-11/20261127_brow-startup_4.jpg"
-      ],
-      "metricool_id": 437450671
-    },
-    {
-      "date": "2026-12-02",
-      "topic": 4,
-      "keyword": "리턴브로우 교육",
-      "files": [
-        "2026-12/20261202_returnbrow-edu_1.jpg",
-        "2026-12/20261202_returnbrow-edu_2.jpg",
-        "2026-12/20261202_returnbrow-edu_3.jpg",
-        "2026-12/20261202_returnbrow-edu_4.jpg",
-        "2026-12/20261202_returnbrow-edu_5.jpg",
-        "2026-12/20261202_returnbrow-edu_6.jpg",
-        "2026-12/20261202_returnbrow-edu_7.jpg"
-      ],
-      "metricool_id": 449882688,
-      "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
-    },
-    {
-      "date": "2026-12-04",
-      "topic": 5,
-      "keyword": "반영구학원 첫 수업",
-      "files": [
-        "2026-12/20261204_first-class_1.jpg",
-        "2026-12/20261204_first-class_2.jpg",
-        "2026-12/20261204_first-class_3.jpg",
-        "2026-12/20261204_first-class_4.jpg",
-        "2026-12/20261204_first-class_5.jpg",
-        "2026-12/20261204_first-class_6.jpg",
-        "2026-12/20261204_first-class_7.jpg"
-      ],
-      "metricool_id": 449882962,
-      "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
-    },
-    {
-      "date": "2026-12-06",
-      "topic": 1,
-      "keyword": "눈썹문신 배우기",
-      "files": [
-        "2026-12/20261206_course-guide_1.jpg",
-        "2026-12/20261206_course-guide_2.jpg",
-        "2026-12/20261206_course-guide_3.jpg",
-        "2026-12/20261206_course-guide_4.jpg",
-        "2026-12/20261206_course-guide_5.jpg",
-        "2026-12/20261206_course-guide_6.jpg",
-        "2026-12/20261206_course-guide_7.jpg"
-      ],
-      "metricool_id": 449883133,
-      "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
-    },
-    {
-      "date": "2026-12-07",
-      "topic": 2,
-      "keyword": "리커버복원술",
-      "files": [
-        "2026-12/20261207_recover-restore_1.jpg",
-        "2026-12/20261207_recover-restore_2.jpg",
-        "2026-12/20261207_recover-restore_3.jpg",
-        "2026-12/20261207_recover-restore_4.jpg",
-        "2026-12/20261207_recover-restore_5.jpg",
-        "2026-12/20261207_recover-restore_6.jpg",
-        "2026-12/20261207_recover-restore_7.jpg"
-      ],
-      "metricool_id": 456264629,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-09",
-      "topic": 3,
-      "keyword": "문신사 국가시험",
-      "files": [
-        "2026-12/20261209_tattoo-exam_1.jpg",
-        "2026-12/20261209_tattoo-exam_2.jpg",
-        "2026-12/20261209_tattoo-exam_3.jpg",
-        "2026-12/20261209_tattoo-exam_4.jpg",
-        "2026-12/20261209_tattoo-exam_5.jpg",
-        "2026-12/20261209_tattoo-exam_6.jpg",
-        "2026-12/20261209_tattoo-exam_7.jpg"
-      ],
-      "metricool_id": 456264637,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-11",
-      "topic": 4,
-      "keyword": "눈썹문신 푸른빛",
-      "files": [
-        "2026-12/20261211_brow-blue-tone_1.jpg",
-        "2026-12/20261211_brow-blue-tone_2.jpg",
-        "2026-12/20261211_brow-blue-tone_3.jpg",
-        "2026-12/20261211_brow-blue-tone_4.jpg",
-        "2026-12/20261211_brow-blue-tone_5.jpg",
-        "2026-12/20261211_brow-blue-tone_6.jpg",
-        "2026-12/20261211_brow-blue-tone_7.jpg"
-      ],
-      "metricool_id": 456264649,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-14",
-      "topic": 5,
-      "keyword": "반영구학원 상담",
-      "files": [
-        "2026-12/20261214_academy-consult_1.jpg",
-        "2026-12/20261214_academy-consult_2.jpg",
-        "2026-12/20261214_academy-consult_3.jpg",
-        "2026-12/20261214_academy-consult_4.jpg",
-        "2026-12/20261214_academy-consult_5.jpg",
-        "2026-12/20261214_academy-consult_6.jpg",
-        "2026-12/20261214_academy-consult_7.jpg"
-      ],
-      "metricool_id": 466100027,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": 1,
-      "keyword": "눈썹문신 연습",
-      "files": [
-        "2026-12/20261216_brow-practice_1.jpg",
-        "2026-12/20261216_brow-practice_2.jpg",
-        "2026-12/20261216_brow-practice_3.jpg",
-        "2026-12/20261216_brow-practice_4.jpg",
-        "2026-12/20261216_brow-practice_5.jpg",
-        "2026-12/20261216_brow-practice_6.jpg",
-        "2026-12/20261216_brow-practice_7.jpg"
-      ],
-      "metricool_id": 466100234,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-18",
-      "topic": 2,
-      "keyword": "사실묘사 눈썹",
-      "files": [
-        "2026-12/20261218_realistic-brow_1.jpg",
-        "2026-12/20261218_realistic-brow_2.jpg",
-        "2026-12/20261218_realistic-brow_3.jpg",
-        "2026-12/20261218_realistic-brow_4.jpg",
-        "2026-12/20261218_realistic-brow_5.jpg",
-        "2026-12/20261218_realistic-brow_6.jpg",
-        "2026-12/20261218_realistic-brow_7.jpg"
-      ],
-      "metricool_id": 466100383,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-21",
-      "topic": 3,
-      "keyword": "눈썹문신 재수강",
-      "files": [
-        "2026-12/20261221_brow-retake_1.jpg",
-        "2026-12/20261221_brow-retake_2.jpg",
-        "2026-12/20261221_brow-retake_3.jpg",
-        "2026-12/20261221_brow-retake_4.jpg",
-        "2026-12/20261221_brow-retake_5.jpg",
-        "2026-12/20261221_brow-retake_6.jpg",
-        "2026-12/20261221_brow-retake_7.jpg"
-      ],
-      "metricool_id": 476855019,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-23",
-      "topic": 4,
-      "keyword": "리턴브로우",
-      "files": [
-        "2026-12/20261223_returnbrow_1.jpg",
-        "2026-12/20261223_returnbrow_2.jpg",
-        "2026-12/20261223_returnbrow_3.jpg",
-        "2026-12/20261223_returnbrow_4.jpg",
-        "2026-12/20261223_returnbrow_5.jpg",
-        "2026-12/20261223_returnbrow_6.jpg",
-        "2026-12/20261223_returnbrow_7.jpg"
-      ],
-      "metricool_id": 476855383,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
-    },
-    {
-      "date": "2026-12-25",
-      "topic": 5,
-      "keyword": "미용문신 학원",
-      "files": [
-        "2026-12/20261225_beauty-tattoo-academy_1.jpg",
-        "2026-12/20261225_beauty-tattoo-academy_2.jpg",
-        "2026-12/20261225_beauty-tattoo-academy_3_v2.jpg",
-        "2026-12/20261225_beauty-tattoo-academy_4.jpg",
-        "2026-12/20261225_beauty-tattoo-academy_5.jpg",
-        "2026-12/20261225_beauty-tattoo-academy_6.jpg",
-        "2026-12/20261225_beauty-tattoo-academy_7.jpg"
-      ],
-      "metricool_id": 483557836,
-      "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음) / 12-24 공식 FAQ 기준으로 국가시험 일정 문구 수정(첫 시험 일정 미정)"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "11:43 KST",
-      "keyword": "문신사법 카드뉴스 law1",
-      "files": [
-        "2026-12/munsinsa-law/law1/01.jpg",
-        "2026-12/munsinsa-law/law1/02.jpg",
-        "2026-12/munsinsa-law/law1/03.jpg",
-        "2026-12/munsinsa-law/law1/04.jpg",
-        "2026-12/munsinsa-law/law1/05.jpg",
-        "2026-12/munsinsa-law/law1/06.jpg",
-        "2026-12/munsinsa-law/law1/07.jpg",
-        "2026-12/munsinsa-law/law1/08.jpg",
-        "2026-12/munsinsa-law/law1/09.jpg",
-        "2026-12/munsinsa-law/law1/10.jpg"
-      ],
-      "metricool_id": 483556506,
-      "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "11:53 KST",
-      "keyword": "문신사법 카드뉴스 law2",
-      "files": [
-        "2026-12/munsinsa-law/law2/01.jpg",
-        "2026-12/munsinsa-law/law2/02.jpg",
-        "2026-12/munsinsa-law/law2/03.jpg",
-        "2026-12/munsinsa-law/law2/04.jpg",
-        "2026-12/munsinsa-law/law2/05.jpg",
-        "2026-12/munsinsa-law/law2/06.jpg",
-        "2026-12/munsinsa-law/law2/07.jpg",
-        "2026-12/munsinsa-law/law2/08.jpg",
-        "2026-12/munsinsa-law/law2/09.jpg"
-      ],
-      "metricool_id": 483557349,
-      "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "18:00 KST",
-      "keyword": "문신사법 카드뉴스 guide1",
-      "files": [
-        "2026-12/munsinsa-law/guide1/01.jpg",
-        "2026-12/munsinsa-law/guide1/02.jpg",
-        "2026-12/munsinsa-law/guide1/03.jpg",
-        "2026-12/munsinsa-law/guide1/04.jpg",
-        "2026-12/munsinsa-law/guide1/05.jpg",
-        "2026-12/munsinsa-law/guide1/06.jpg",
-        "2026-12/munsinsa-law/guide1/07.jpg",
-        "2026-12/munsinsa-law/guide1/08.jpg",
-        "2026-12/munsinsa-law/guide1/09.jpg",
-        "2026-12/munsinsa-law/guide1/10.jpg"
-      ],
-      "metricool_id": 483557364,
-      "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "18:10 KST",
-      "keyword": "문신사법 카드뉴스 guide2",
-      "files": [
-        "2026-12/munsinsa-law/guide2/01.jpg",
-        "2026-12/munsinsa-law/guide2/02.jpg",
-        "2026-12/munsinsa-law/guide2/03.jpg",
-        "2026-12/munsinsa-law/guide2/04.jpg",
-        "2026-12/munsinsa-law/guide2/05.jpg",
-        "2026-12/munsinsa-law/guide2/06.jpg",
-        "2026-12/munsinsa-law/guide2/07.jpg",
-        "2026-12/munsinsa-law/guide2/08.jpg",
-        "2026-12/munsinsa-law/guide2/09.jpg",
-        "2026-12/munsinsa-law/guide2/10.jpg"
-      ],
-      "metricool_id": 483557380,
-      "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:00 KST",
-      "keyword": "문신사법 카드뉴스 faq1",
-      "files": [
-        "2026-12/munsinsa-law/faq1/01.jpg",
-        "2026-12/munsinsa-law/faq1/02.jpg",
-        "2026-12/munsinsa-law/faq1/03.jpg",
-        "2026-12/munsinsa-law/faq1/04.jpg",
-        "2026-12/munsinsa-law/faq1/05.jpg",
-        "2026-12/munsinsa-law/faq1/06.jpg",
-        "2026-12/munsinsa-law/faq1/07.jpg",
-        "2026-12/munsinsa-law/faq1/08.jpg",
-        "2026-12/munsinsa-law/faq1/09.jpg",
-        "2026-12/munsinsa-law/faq1/10.jpg"
-      ],
-      "metricool_id": 483557394,
-      "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:10 KST",
-      "keyword": "문신사법 카드뉴스 faq2",
-      "files": [
-        "2026-12/munsinsa-law/faq2/01.jpg",
-        "2026-12/munsinsa-law/faq2/02.jpg",
-        "2026-12/munsinsa-law/faq2/03.jpg",
-        "2026-12/munsinsa-law/faq2/04.jpg",
-        "2026-12/munsinsa-law/faq2/05.jpg",
-        "2026-12/munsinsa-law/faq2/06.jpg",
-        "2026-12/munsinsa-law/faq2/07.jpg",
-        "2026-12/munsinsa-law/faq2/08.jpg",
-        "2026-12/munsinsa-law/faq2/09.jpg"
-      ],
-      "metricool_id": 483557412,
-      "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
-    }
-  ]
+ "next_topic": 4,
+ "posted": [
+  {
+   "date": "2026-11-09",
+   "topic": 3,
+   "file": "2026-11/20261109_last-choice.jpg",
+   "metricool_id": 417042117,
+   "keyword": "반영구학원",
+   "note": "알림 미확인으로 미발행 → 2026-11-10 20:00 자동발행으로 재예약",
+   "republish_metricool_id": 422883282,
+   "realphoto_repost": {
+    "metricool_id": 435170125,
+    "when": "2026-11-20 16:00 KST",
+    "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "topic": 1,
+   "keyword": "눈썹문신학원",
+   "files": [
+    "2026-11/20261111_eyebrow-academy-patent_1.jpg",
+    "2026-11/20261111_eyebrow-academy-patent_2.jpg",
+    "2026-11/20261111_eyebrow-academy-patent_3.jpg",
+    "2026-11/20261111_eyebrow-academy-patent_4.jpg"
+   ],
+   "metricool_id": 422883681,
+   "realphoto_repost": {
+    "metricool_id": 435170203,
+    "when": "2026-11-20 16:30 KST",
+    "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "topic": 2,
+   "keyword": "망친눈썹 복구",
+   "files": [
+    "2026-11/20261113_ruined-brow-recover_1.jpg",
+    "2026-11/20261113_ruined-brow-recover_2.jpg",
+    "2026-11/20261113_ruined-brow-recover_3.jpg",
+    "2026-11/20261113_ruined-brow-recover_4.jpg"
+   ],
+   "metricool_id": 422883697,
+   "realphoto_repost": {
+    "metricool_id": 435170283,
+    "when": "2026-11-20 17:00 KST",
+    "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "topic": 3,
+   "keyword": "문신사자격증",
+   "files": [
+    "2026-11/20261116_tattoo-license_1.jpg",
+    "2026-11/20261116_tattoo-license_2.jpg",
+    "2026-11/20261116_tattoo-license_3.jpg",
+    "2026-11/20261116_tattoo-license_4.jpg"
+   ],
+   "metricool_id": 428779021,
+   "realphoto_repost": {
+    "metricool_id": 435170339,
+    "when": "2026-11-20 17:30 KST",
+    "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "topic": 4,
+   "keyword": "눈썹 잔흔 수정",
+   "files": [
+    "2026-11/20261118_brow-residue-fix_1.jpg",
+    "2026-11/20261118_brow-residue-fix_2.jpg",
+    "2026-11/20261118_brow-residue-fix_3.jpg",
+    "2026-11/20261118_brow-residue-fix_4.jpg"
+   ],
+   "metricool_id": 428779031,
+   "realphoto_repost": {
+    "metricool_id": 435170418,
+    "when": "2026-11-20 18:00 KST",
+    "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "topic": 5,
+   "keyword": "군자역 반영구",
+   "files": [
+    "2026-11/20261120_gunja-academy_1.jpg",
+    "2026-11/20261120_gunja-academy_2.jpg",
+    "2026-11/20261120_gunja-academy_3.jpg",
+    "2026-11/20261120_gunja-academy_4.jpg"
+   ],
+   "metricool_id": 428779042,
+   "realphoto_repost": {
+    "metricool_id": 435170495,
+    "when": "2026-11-20 18:30 KST",
+    "note": "캐릭터→실사 사진 교체본(2026-11/real/) 재발행. 기존 게시물은 인스타 앱에서 직접 삭제 필요"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "topic": 1,
+   "keyword": "미용문신 전문교육기관",
+   "files": [
+    "2026-11/20261123_beauty-tattoo-institute_1.jpg",
+    "2026-11/20261123_beauty-tattoo-institute_2.jpg",
+    "2026-11/20261123_beauty-tattoo-institute_3.jpg",
+    "2026-11/20261123_beauty-tattoo-institute_4.jpg"
+   ],
+   "metricool_id": 437450451
+  },
+  {
+   "date": "2026-11-25",
+   "topic": 2,
+   "keyword": "반영구 재수강",
+   "files": [
+    "2026-11/20261125_brow-retake-realistic_1.jpg",
+    "2026-11/20261125_brow-retake-realistic_2.jpg",
+    "2026-11/20261125_brow-retake-realistic_3.jpg",
+    "2026-11/20261125_brow-retake-realistic_4.jpg"
+   ],
+   "metricool_id": 437450661,
+   "note": "brand/brows 비어 있어 눈썹 사진 없이 텍스트·특허증·수업 사진으로 구성"
+  },
+  {
+   "date": "2026-11-27",
+   "topic": 3,
+   "keyword": "반영구 창업",
+   "files": [
+    "2026-11/20261127_brow-startup_1.jpg",
+    "2026-11/20261127_brow-startup_2.jpg",
+    "2026-11/20261127_brow-startup_3.jpg",
+    "2026-11/20261127_brow-startup_4.jpg"
+   ],
+   "metricool_id": 437450671
+  },
+  {
+   "date": "2026-12-02",
+   "topic": 4,
+   "keyword": "리턴브로우 교육",
+   "files": [
+    "2026-12/20261202_returnbrow-edu_1.jpg",
+    "2026-12/20261202_returnbrow-edu_2.jpg",
+    "2026-12/20261202_returnbrow-edu_3.jpg",
+    "2026-12/20261202_returnbrow-edu_4.jpg",
+    "2026-12/20261202_returnbrow-edu_5.jpg",
+    "2026-12/20261202_returnbrow-edu_6.jpg",
+    "2026-12/20261202_returnbrow-edu_7.jpg"
+   ],
+   "metricool_id": 449882688,
+   "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
+  },
+  {
+   "date": "2026-12-04",
+   "topic": 5,
+   "keyword": "반영구학원 첫 수업",
+   "files": [
+    "2026-12/20261204_first-class_1.jpg",
+    "2026-12/20261204_first-class_2.jpg",
+    "2026-12/20261204_first-class_3.jpg",
+    "2026-12/20261204_first-class_4.jpg",
+    "2026-12/20261204_first-class_5.jpg",
+    "2026-12/20261204_first-class_6.jpg",
+    "2026-12/20261204_first-class_7.jpg"
+   ],
+   "metricool_id": 449882962,
+   "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": 1,
+   "keyword": "눈썹문신 배우기",
+   "files": [
+    "2026-12/20261206_course-guide_1.jpg",
+    "2026-12/20261206_course-guide_2.jpg",
+    "2026-12/20261206_course-guide_3.jpg",
+    "2026-12/20261206_course-guide_4.jpg",
+    "2026-12/20261206_course-guide_5.jpg",
+    "2026-12/20261206_course-guide_6.jpg",
+    "2026-12/20261206_course-guide_7.jpg"
+   ],
+   "metricool_id": 449883133,
+   "note": "인기게시물 벤치마킹 형식(7장 캐러셀) 첫 적용"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": 2,
+   "keyword": "리커버복원술",
+   "files": [
+    "2026-12/20261207_recover-restore_1.jpg",
+    "2026-12/20261207_recover-restore_2.jpg",
+    "2026-12/20261207_recover-restore_3.jpg",
+    "2026-12/20261207_recover-restore_4.jpg",
+    "2026-12/20261207_recover-restore_5.jpg",
+    "2026-12/20261207_recover-restore_6.jpg",
+    "2026-12/20261207_recover-restore_7.jpg"
+   ],
+   "metricool_id": 456264629,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": 3,
+   "keyword": "문신사 국가시험",
+   "files": [
+    "2026-12/20261209_tattoo-exam_1.jpg",
+    "2026-12/20261209_tattoo-exam_2.jpg",
+    "2026-12/20261209_tattoo-exam_3.jpg",
+    "2026-12/20261209_tattoo-exam_4.jpg",
+    "2026-12/20261209_tattoo-exam_5.jpg",
+    "2026-12/20261209_tattoo-exam_6.jpg",
+    "2026-12/20261209_tattoo-exam_7.jpg"
+   ],
+   "metricool_id": 456264637,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": 4,
+   "keyword": "눈썹문신 푸른빛",
+   "files": [
+    "2026-12/20261211_brow-blue-tone_1.jpg",
+    "2026-12/20261211_brow-blue-tone_2.jpg",
+    "2026-12/20261211_brow-blue-tone_3.jpg",
+    "2026-12/20261211_brow-blue-tone_4.jpg",
+    "2026-12/20261211_brow-blue-tone_5.jpg",
+    "2026-12/20261211_brow-blue-tone_6.jpg",
+    "2026-12/20261211_brow-blue-tone_7.jpg"
+   ],
+   "metricool_id": 456264649,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": 5,
+   "keyword": "반영구학원 상담",
+   "files": [
+    "2026-12/20261214_academy-consult_1.jpg",
+    "2026-12/20261214_academy-consult_2.jpg",
+    "2026-12/20261214_academy-consult_3.jpg",
+    "2026-12/20261214_academy-consult_4.jpg",
+    "2026-12/20261214_academy-consult_5.jpg",
+    "2026-12/20261214_academy-consult_6.jpg",
+    "2026-12/20261214_academy-consult_7.jpg"
+   ],
+   "metricool_id": 466100027,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": 1,
+   "keyword": "눈썹문신 연습",
+   "files": [
+    "2026-12/20261216_brow-practice_1.jpg",
+    "2026-12/20261216_brow-practice_2.jpg",
+    "2026-12/20261216_brow-practice_3.jpg",
+    "2026-12/20261216_brow-practice_4.jpg",
+    "2026-12/20261216_brow-practice_5.jpg",
+    "2026-12/20261216_brow-practice_6.jpg",
+    "2026-12/20261216_brow-practice_7.jpg"
+   ],
+   "metricool_id": 466100234,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": 2,
+   "keyword": "사실묘사 눈썹",
+   "files": [
+    "2026-12/20261218_realistic-brow_1.jpg",
+    "2026-12/20261218_realistic-brow_2.jpg",
+    "2026-12/20261218_realistic-brow_3.jpg",
+    "2026-12/20261218_realistic-brow_4.jpg",
+    "2026-12/20261218_realistic-brow_5.jpg",
+    "2026-12/20261218_realistic-brow_6.jpg",
+    "2026-12/20261218_realistic-brow_7.jpg"
+   ],
+   "metricool_id": 466100383,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": 3,
+   "keyword": "눈썹문신 재수강",
+   "files": [
+    "2026-12/20261221_brow-retake_1.jpg",
+    "2026-12/20261221_brow-retake_2.jpg",
+    "2026-12/20261221_brow-retake_3.jpg",
+    "2026-12/20261221_brow-retake_4.jpg",
+    "2026-12/20261221_brow-retake_5.jpg",
+    "2026-12/20261221_brow-retake_6.jpg",
+    "2026-12/20261221_brow-retake_7.jpg"
+   ],
+   "metricool_id": 476855019,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": 4,
+   "keyword": "리턴브로우",
+   "files": [
+    "2026-12/20261223_returnbrow_1.jpg",
+    "2026-12/20261223_returnbrow_2.jpg",
+    "2026-12/20261223_returnbrow_3.jpg",
+    "2026-12/20261223_returnbrow_4.jpg",
+    "2026-12/20261223_returnbrow_5.jpg",
+    "2026-12/20261223_returnbrow_6.jpg",
+    "2026-12/20261223_returnbrow_7.jpg"
+   ],
+   "metricool_id": 476855383,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": 5,
+   "keyword": "미용문신 학원",
+   "files": [
+    "2026-12/20261225_beauty-tattoo-academy_1.jpg",
+    "2026-12/20261225_beauty-tattoo-academy_2.jpg",
+    "2026-12/20261225_beauty-tattoo-academy_3_v2.jpg",
+    "2026-12/20261225_beauty-tattoo-academy_4.jpg",
+    "2026-12/20261225_beauty-tattoo-academy_5.jpg",
+    "2026-12/20261225_beauty-tattoo-academy_6.jpg",
+    "2026-12/20261225_beauty-tattoo-academy_7.jpg"
+   ],
+   "metricool_id": 483557836,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음) / 12-24 공식 FAQ 기준으로 국가시험 일정 문구 수정(첫 시험 일정 미정)"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:43 KST",
+   "keyword": "문신사법 카드뉴스 law1",
+   "files": [
+    "2026-12/munsinsa-law/law1/01.jpg",
+    "2026-12/munsinsa-law/law1/02.jpg",
+    "2026-12/munsinsa-law/law1/03.jpg",
+    "2026-12/munsinsa-law/law1/04.jpg",
+    "2026-12/munsinsa-law/law1/05.jpg",
+    "2026-12/munsinsa-law/law1/06.jpg",
+    "2026-12/munsinsa-law/law1/07.jpg",
+    "2026-12/munsinsa-law/law1/08.jpg",
+    "2026-12/munsinsa-law/law1/09.jpg",
+    "2026-12/munsinsa-law/law1/10.jpg"
+   ],
+   "metricool_id": 483556506,
+   "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:53 KST",
+   "keyword": "문신사법 카드뉴스 law2",
+   "files": [
+    "2026-12/munsinsa-law/law2/01.jpg",
+    "2026-12/munsinsa-law/law2/02.jpg",
+    "2026-12/munsinsa-law/law2/03.jpg",
+    "2026-12/munsinsa-law/law2/04.jpg",
+    "2026-12/munsinsa-law/law2/05.jpg",
+    "2026-12/munsinsa-law/law2/06.jpg",
+    "2026-12/munsinsa-law/law2/07.jpg",
+    "2026-12/munsinsa-law/law2/08.jpg",
+    "2026-12/munsinsa-law/law2/09.jpg"
+   ],
+   "metricool_id": 483557349,
+   "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "18:00 KST",
+   "keyword": "문신사법 카드뉴스 guide1",
+   "files": [
+    "2026-12/munsinsa-law/guide1/01.jpg",
+    "2026-12/munsinsa-law/guide1/02.jpg",
+    "2026-12/munsinsa-law/guide1/03.jpg",
+    "2026-12/munsinsa-law/guide1/04.jpg",
+    "2026-12/munsinsa-law/guide1/05.jpg",
+    "2026-12/munsinsa-law/guide1/06.jpg",
+    "2026-12/munsinsa-law/guide1/07.jpg",
+    "2026-12/munsinsa-law/guide1/08.jpg",
+    "2026-12/munsinsa-law/guide1/09.jpg",
+    "2026-12/munsinsa-law/guide1/10.jpg"
+   ],
+   "metricool_id": 483557364,
+   "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "18:10 KST",
+   "keyword": "문신사법 카드뉴스 guide2",
+   "files": [
+    "2026-12/munsinsa-law/guide2/01.jpg",
+    "2026-12/munsinsa-law/guide2/02.jpg",
+    "2026-12/munsinsa-law/guide2/03.jpg",
+    "2026-12/munsinsa-law/guide2/04.jpg",
+    "2026-12/munsinsa-law/guide2/05.jpg",
+    "2026-12/munsinsa-law/guide2/06.jpg",
+    "2026-12/munsinsa-law/guide2/07.jpg",
+    "2026-12/munsinsa-law/guide2/08.jpg",
+    "2026-12/munsinsa-law/guide2/09.jpg",
+    "2026-12/munsinsa-law/guide2/10.jpg"
+   ],
+   "metricool_id": 483557380,
+   "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "10:00 KST",
+   "keyword": "문신사법 카드뉴스 faq1",
+   "files": [
+    "2026-12/munsinsa-law/faq1/01.jpg",
+    "2026-12/munsinsa-law/faq1/02.jpg",
+    "2026-12/munsinsa-law/faq1/03.jpg",
+    "2026-12/munsinsa-law/faq1/04.jpg",
+    "2026-12/munsinsa-law/faq1/05.jpg",
+    "2026-12/munsinsa-law/faq1/06.jpg",
+    "2026-12/munsinsa-law/faq1/07.jpg",
+    "2026-12/munsinsa-law/faq1/08.jpg",
+    "2026-12/munsinsa-law/faq1/09.jpg",
+    "2026-12/munsinsa-law/faq1/10.jpg"
+   ],
+   "metricool_id": 483557394,
+   "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "10:10 KST",
+   "keyword": "문신사법 카드뉴스 faq2",
+   "files": [
+    "2026-12/munsinsa-law/faq2/01.jpg",
+    "2026-12/munsinsa-law/faq2/02.jpg",
+    "2026-12/munsinsa-law/faq2/03.jpg",
+    "2026-12/munsinsa-law/faq2/04.jpg",
+    "2026-12/munsinsa-law/faq2/05.jpg",
+    "2026-12/munsinsa-law/faq2/06.jpg",
+    "2026-12/munsinsa-law/faq2/07.jpg",
+    "2026-12/munsinsa-law/faq2/08.jpg",
+    "2026-12/munsinsa-law/faq2/09.jpg"
+   ],
+   "metricool_id": 483557412,
+   "note": "원장님 별도 요청 특별편(주제 순환과 무관)"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": 1,
+   "keyword": "반영구 특허",
+   "files": [
+    "2026-12/20261228_pmu-patent_1.jpg",
+    "2026-12/20261228_pmu-patent_2.jpg",
+    "2026-12/20261228_pmu-patent_3.jpg",
+    "2026-12/20261228_pmu-patent_4.jpg",
+    "2026-12/20261228_pmu-patent_5.jpg",
+    "2026-12/20261228_pmu-patent_6.jpg",
+    "2026-12/20261228_pmu-patent_7.jpg"
+   ],
+   "metricool_id": 488013996,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": 2,
+   "keyword": "눈썹문신 기법",
+   "files": [
+    "2026-12/20261230_brow-technique_1.jpg",
+    "2026-12/20261230_brow-technique_2.jpg",
+    "2026-12/20261230_brow-technique_3.jpg",
+    "2026-12/20261230_brow-technique_4.jpg",
+    "2026-12/20261230_brow-technique_5.jpg",
+    "2026-12/20261230_brow-technique_6.jpg",
+    "2026-12/20261230_brow-technique_7.jpg"
+   ],
+   "metricool_id": 488014023,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": 3,
+   "keyword": "문신사 면허",
+   "files": [
+    "2027-01/20270101_tattooist-license_1.jpg",
+    "2027-01/20270101_tattooist-license_2.jpg",
+    "2027-01/20270101_tattooist-license_3.jpg",
+    "2027-01/20270101_tattooist-license_4.jpg",
+    "2027-01/20270101_tattooist-license_5.jpg",
+    "2027-01/20270101_tattooist-license_6.jpg",
+    "2027-01/20270101_tattooist-license_7.jpg"
+   ],
+   "metricool_id": 488014045,
+   "note": "7장 캐러셀, 실사 사진만(brand/brows 비어 있어 눈썹 사진 없음)"
+  }
+ ]
 }
